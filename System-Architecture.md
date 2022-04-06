@@ -6,6 +6,8 @@ This wiki will give a current description of the product at the time, as well as
 
 # **Software Architecture** #
 
+## High-level Outline ##
+
 The architecture for our system to be was decided early into the design process. We decided upon a 3-tier client-server with closed layers architectural style. This made the most sense, as it fits with the business rules; given requirements and allows us to easily make changes to the individual components later on in the development cycles of future sprints if need be. Some more precise reasons why we picked this architectural style include:
 
 1. We had an idea of what server we would be using for the software to be and knew that it would provide greater scalability; security and maintenance.
